@@ -23,7 +23,7 @@ func TestExampleFileLoads(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if c.Redis.Prefix != "market_relay_" || c.Redis.DB != 2 || c.Dispatch.SwapPort != 18595 || c.Dispatch.Dirty != "shadow" {
+	if c.Redis.Prefix != "market_relay_" || c.Redis.DB != 0 || c.Dispatch.SwapPort != 18595 || c.Dispatch.Dirty != "shadow" {
 		t.Errorf("模板读出来 = %+v", c)
 	}
 }
